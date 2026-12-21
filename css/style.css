@@ -40,7 +40,7 @@ header::before {
 	content: "";
 	position: absolute;
 	inset: 0;
-	background: rgb(241 236 236 / 60%);
+	background: rgb(241 236 236 / 85%);
 }
 
 .section_overlay {
@@ -52,7 +52,7 @@ header::before {
 	padding-bottom: 210px;
 }
 
-.home_text h3{
+.home_text h3 {
 	font-size: 21px;
 	font-weight: 500;
 }
@@ -89,6 +89,14 @@ header::before {
 	text-transform: uppercase;
 }
 
+.home-btn-img{
+	height: 65px;
+}
+
+.home-btn-container{
+	margin-top: 200px;
+}
+
 /********* Section title **********/
 
 .section_title h2 {
@@ -104,6 +112,20 @@ header::before {
 	margin-bottom: 70px;
 }
 
+.section_title_details h1 {
+	font-size: 25px;
+	color: #000;
+	text-transform: uppercase;
+	margin-top: 150px;
+	letter-spacing: 6px;
+	margin-bottom: 10px;
+}
+
+.section_title_details h2 {
+	font-size: 15px;
+	margin-top: 0px;
+	font-weight: 700;
+}
 
 /********* About Us **********/
 
@@ -146,6 +168,14 @@ header::before {
 	text-align: left;
 }
 
+.none-marker-item {
+	list-style-type: none;
+	text-align: right;
+}
+
+.none-marker-item a{
+	text-decoration: none;
+}
 
 /********** Typical Task & Price **********/
 
@@ -168,18 +198,22 @@ header::before {
 }
 
 /********** remote consult **********/
-.consult{
+.consult {
 	margin-bottom: 45px;
 }
 
 /********** Info-blog **********/
 
-.useful_button{
+.useful_button {
 	font-weight: 600;
 }
 
 .info_blog_item {
 	margin: 30px 0 10px 0;
+}
+
+.details_info_section {
+	margin-top: 120px;
 }
 
 .info_blog_title {
@@ -200,7 +234,18 @@ header::before {
 	font-size: 13px;
 }
 
+.details_info_blog {
+	margin-top: 10px;
+	font-size: 14px;
+	letter-spacing: 0.8px;
+}
+
 /********** Contact **********/
+
+.details_contact {
+	margin-top: 120px;
+}
+
 .contact-row {
 	display: flex;
 	justify-content: center;
