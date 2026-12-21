@@ -1,12 +1,5 @@
 User-agent: *
-Allow: /
+Disallow: /tmp/
 
 Sitemap: https://cm-legal.ru/sitemap.xml
-
-Disallow: /css/
-Disallow: /js/
-Disallow: /images/
-Disallow: /favicon/
-Disallow: /fonts/
-Disallow: /tmp/
 

@@ -1,41 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  
+
   <!-- Главная страница -->
   <url>
     <loc>https://cm-legal.ru/</loc>
-    <lastmod>2025-10-10</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-21</lastmod>
     <priority>1.0</priority>
   </url>
 
-  <!-- Разделы одностраничника -->
+  <!-- Гражданско-правовые споры -->
   <url>
-    <loc>https://cm-legal.ru/#ABOUT</loc>
-    <lastmod>2025-10-23</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://cm-legal.ru/civil-disputes/</loc>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
 
+  <!-- Защита прав потребителей -->
   <url>
-    <loc>https://cm-legal.ru/#SERVICE</loc>
-    <lastmod>2025-10-23</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://cm-legal.ru/consumer-rights/</loc>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
 
+  <!-- Интеллектуальная собственность -->
   <url>
-    <loc>https://cm-legal.ru/#PRICE</loc>
-    <lastmod>2025-10-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://cm-legal.ru/intellectual-property/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
   </url>
 
+  <!-- Недвижимость и регистрация прав -->
   <url>
-    <loc>https://cm-legal.ru/#CONTACT</loc>
-    <lastmod>2025-10-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://cm-legal.ru/real-estate/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
   </url>
 
 </urlset>
